@@ -5,7 +5,7 @@
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
 | macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.0/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.0/DeskKite-Windows-x64-setup.exe) | 从托盘退出客户端，运行安装程序。确认管理员权限后可查看进度，安装完成后从开始菜单打开。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.0/DeskKite-Windows-x64-setup.exe) | 从托盘退出客户端，运行安装程序。确认管理员权限后可查看进度。安装时配置远控服务，并允许客户端与共享程序在本地子网内直连，安装完成后从开始菜单打开。 |
 
 [版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.0) · [文件校验值](SHA256SUMS.txt)
 
