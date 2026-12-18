@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="haze" x2="0" y2="1">
+   <stop stop-color="#fff" stop-opacity=".95"/>
+   <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ridge" x2="0" y2="1">
+   <stop stop-color="#91c2ff" stop-opacity=".54"/>
+   <stop offset="1" stop-color="#bfdcff" stop-opacity=".05"/>
+  </linearGradient>
+ </defs>
+ <g fill="url(#haze)">
+  <path d="M0 215c33 6 57-16 95-12 35-14 78-9 116-2-84-1-142 19-211 31z"/>
+  <path d="M1600 68c-31 12-33 30-70 31-80 6-99 49-221 49 127 13 185-22 291-19z"/>
+  <path d="M1600 173c-79 7-211 86-389 99 144 25 282-38 389-31z"/>
+  <path d="M439 327c123-19 107-56 187-48 24-20 59-25 119-23 133-76 281-35 374-86-156 80-535 155-680 157z"/>
+  <path d="M0 401c117 25 224-49 360-24-173 8-222 56-360 51z"/>
+ </g>
+ <g fill="url(#ridge)">
+  <path opacity=".43" d="m0 408 90 57 74 28 92-6 102 17 142 29 75-24 49-9 116-39 91-10 87-23 154 19 87 42 135-33 87-19 122-67 97-38v308H0z"/>
+  <path opacity=".57" d="m0 487 69 6 87 38 51 3 119 29L552 540l106-27 61 4 226-34 287 32 197-18 171-93v236H0z"/>
+  <path d="m0 509 57 11 111 42 78 9 126 28 227-27 81-27 170 27 133-17 182-34 89-45 123 28 113-16 110-41v193H0z"/>
+ </g>
+ <path d="M0 571c226 55 339 14 525 31 411 37 720 32 1075-55v93H0z" fill="white" opacity=".6"/>
+</svg>
