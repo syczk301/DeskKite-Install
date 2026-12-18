@@ -1,28 +1,32 @@
-# DeskKite 安装指南
+# DeskKite 3.0.0
 
-**2.2.7** · [查看版本详情](https://github.com/syczk301/DeskKite/releases/tag/v2.2.7) · [核对 SHA-256](SHA256SUMS.txt)
+适用于 Mac 和 Windows 的远程桌面客户端。可远程控制或观看另一台电脑，传输文件，使用文字剪贴板和远程终端。
 
-请先在浏览器中登录有下载权限的 GitHub 账号。未登录或未获授权时，GitHub 可能显示 404。此版本需手动下载安装。
-
-| 平台 | 安装包 | 安装方法 |
+| 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite/releases/download/v2.2.7/DeskKite-macOS-arm64.dmg) | 打开磁盘映像，将应用拖到“应用程序”。 |
-| Windows · x64 | [下载安装版](https://github.com/syczk301/DeskKite/releases/download/v2.2.7/DeskKite-Windows-x64-setup.exe) | 退出正在运行的客户端，再运行安装程序。 |
-| Windows · x64 便携版 | [下载 ZIP](https://github.com/syczk301/DeskKite/releases/download/v2.2.7/DeskKite-Windows-x64.zip) | 完整解压目录后运行 DeskKite.exe。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite/releases/download/v2.2.7/DeskKite-Android-arm64.apk) | 打开 APK，按系统提示完成安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.0/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.0/DeskKite-Windows-x64-setup.exe) | 从托盘退出客户端，运行安装程序。确认管理员权限后可查看进度，安装完成后从开始菜单打开。 |
 
-## 文件校验
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.0) · [文件校验值](SHA256SUMS.txt)
 
-在下载目录中执行相应命令，核对输出与[校验文件](SHA256SUMS.txt)中的同名条目。若不一致，请勿安装。
+## 更新
 
-**macOS**
+从旧版本或预览版切换到 3.0.0 时，请手动下载上方安装包。3.0.0 起，在「设置 → 关于与更新 → 检查更新」获取新版本。macOS 使用 Sparkle 2.10.1，Windows 使用 WinSparkle。两端通过本仓库获取更新并验证签名。更新前请结束远控并保存工作。
 
-    shasum -a 256 DeskKite-macOS-arm64.dmg
+本次发布仅包含桌面端。Android 仍为旧版，未随本次更新。
 
-**Windows PowerShell**
+## 安装前核对
 
-    Get-FileHash .\DeskKite-Windows-x64-setup.exe -Algorithm SHA256
+安装包可直接下载。Mac 使用本地签名，未经过 Apple 公证。Windows 安装程序没有 Authenticode 发布者证书。系统可能显示开发者或发布者验证提示。请核对下载来源，并将以下命令的结果与本次发布的 SHA-256 校验值比对。校验不符时请勿运行。
 
-## 许可范围
+macOS 终端
 
-[MIT](LICENSE) 适用于本仓库原创的安装文档。链接指向的应用、引擎及第三方组件各自保留原有许可。2.2.7 的授权下载者可通过同一 GitHub 账号访问[对应版本源码](https://github.com/syczk301/DeskKite/tree/v2.2.7)和[许可文本](https://github.com/syczk301/DeskKite/blob/v2.2.7/LICENSE)。
+    shasum -a 256 ~/Downloads/DeskKite-macOS-arm64.dmg
+
+Windows PowerShell
+
+    Get-FileHash "$HOME\Downloads\DeskKite-Windows-x64-setup.exe" -Algorithm SHA256
+
+## 许可
+
+本仓库只发布安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.0 的自有应用代码保留所有权利。第三方组件沿用各自许可，详见安装包内的 NOTICES.txt。
