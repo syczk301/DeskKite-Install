@@ -1,4 +1,4 @@
-# DeskKite 3.0.2
+# DeskKite 3.0.3
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,16 +6,17 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.2/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.2/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.3/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.3/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.2) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.3) · [文件校验值](SHA256SUMS.txt)
 
 ## 本次改进
 
-- Mac 被控端在连接时会先唤醒显示器，并延长等待屏幕就绪的时间，减少锁屏或休眠后首帧出现前连接中断的问题。
-- Windows 优化了桌面和锁屏画面的采集与传输，静止时也会持续刷新，减少画面长时间停留和鼠标拖影。
-- 自动解锁设置集中在远控窗口的「控制中心」。连接 Windows 时会读取锁屏账户名，并改进刚锁屏就重新连接时的状态识别。
+远控窗口切到后台后，在首页选中正在连接的设备，点击蓝色的「返回会话」即可回到原窗口。
+
+- 按钮新增白色显示器图标，常规窗口下位于设备信息右侧，和「结束控制」分开。
+- 窗口较窄时，按钮在设备信息下方单独居中显示。
 
 ## 更新
 
@@ -39,4 +40,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.2 的自有应用代码保留所有权利。第三方组件沿用各自许可，详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.3 的自有应用代码保留所有权利。第三方组件沿用各自许可，详见安装包内的 NOTICES.txt。
