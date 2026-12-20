@@ -1,4 +1,4 @@
-# DeskKite 3.0.14
+# DeskKite 3.0.15
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,15 +6,15 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.14/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.14/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.14/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.15/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.15/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.15/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.14) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.15) · [文件校验值](SHA256SUMS.txt)
 
 ## 更新
 
-3.0.14 在桌面端锁屏画面新增「解锁电脑」。同一次远控中再次锁屏后，可以点击按钮使用已保存的解锁信息。解锁设置跟随当前远控窗口，顶部标签优先显示远端显示器型号。建议控制端和被控端都升级并重启 DeskKite。
+3.0.15 将「全部设备」分成电脑和手机/平板两组，侧栏默认只列出其他电脑，本机在列表中标注。桌面端移除「连接与权限」页面和「远程访问」开关，原有解锁授权选择保留。Mac 每次打开主窗口后只在设备页提醒缺少的权限，授权完成后不再提示。
 
 ### 桌面端应用内更新
 
@@ -42,4 +42,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.14 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.15 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
