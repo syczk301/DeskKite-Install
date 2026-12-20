@@ -85,7 +85,7 @@ article p,.caption,details p{font-size:15px;color:var(--muted);line-height:1.85}
 .caption{margin:12px 0 40px}
 .caption a,.history a,details a,.platforms small a{color:#105acb}
 .caption a:hover,.history a:hover,details a:hover,.platforms small a:hover{text-decoration:underline}
-.platforms{max-width:740px;margin:auto;grid-template-columns:repeat(2,1fr);gap:22px}
+.platforms{max-width:1080px;margin:auto;grid-template-columns:repeat(3,1fr);gap:22px}
 .platforms article{background:white;padding:36px 15px 25px;border:1px solid #e2ecf7;border-radius:21px;box-shadow:0 10px 26px #114e9b05}
 .platforms article>.i{font-size:37px}
 .platforms h3{font-size:24px;margin-top:12px}

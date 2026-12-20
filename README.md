@@ -1,30 +1,30 @@
-# DeskKite 3.0.4
+# DeskKite 3.0.5
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
-适用于 Mac 和 Windows 的远程桌面客户端。可远程控制或观看另一台电脑，传输文件，使用文字剪贴板和远程终端。
+适用于 Mac、Windows 和 Android 的远程桌面客户端。可远程控制或观看另一台电脑，传输文件，使用文字剪贴板和远程终端。
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.4/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.4/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.5/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.5/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.5/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.4) · [文件校验值](SHA256SUMS.txt)
-
-## 本次改进
-
-修复 Windows 远控 Mac 时，Dock 图标等高饱和区域可能显得过艳的问题。
-
-- Mac 端统一了 H.264 和 H.265 硬件编码的颜色转换和色彩标记，匹配 Windows 端的解码方式。
-- Windows 同步发布 3.0.4。要让这项修复生效，请更新被控的 Mac 并重新连接。仅更新 Windows 无法改变旧版 Mac 发出的画面。
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.5) · [文件校验值](SHA256SUMS.txt)
 
 ## 更新
 
-3.0.0 及以上版本可在「设置 → 关于与更新 → 检查更新」获取新版。macOS 使用 Sparkle 2.10.1，Windows 使用 WinSparkle，均会校验更新签名。从 2.x 或预览版升级时，请先结束会话，再手动安装。
+### 桌面端应用内更新
 
-选择更新后，当前会话继续运行。请在工作结束后正常断开远控，完成文件传输并退出远程终端，让客户端切换版本。Windows 系统级安装需要在本机确认管理员授权。3.0.0 的更新弹窗可能仍为英文，Mac 从 3.0.1 起支持中文更新提示。
+从 3.0.5 起，在「设置 → 关于与更新」或远控窗口的控制中心检查更新。选择「安装并保持连接」，客户端会在后台校验并写入新版，当前会话继续使用原进程，下一次启动时生效。应用内更新不打开安装向导，Windows 仍可能要求确认管理员权限。
 
-本次发布仅包含桌面端。Android 仍为旧版，未随本次更新。
+单路同账号远控且双方支持时，被控端还可选择「安装并自动重连」。控制端同意后才会重启，切换时画面会短暂中断。
+
+从 3.0.4 或更早版本首次升级时，旧客户端仍按原流程处理，可能显示安装界面。建议在空闲时完成这一次升级。
+
+### Android
+
+提供 Android 9 及以上 ARM64 安装包。支持连接桌面设备、远程终端和媒体声音，Android 10 及以上支持 H.264 和 H.265 硬件解码。应用内检查更新后会校验下载内容和签名，安装须经 Android 系统确认。
 
 ## 安装前核对
 
@@ -40,4 +40,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.4 的自有应用代码保留所有权利。第三方组件沿用各自许可，详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.5 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。

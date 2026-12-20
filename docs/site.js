@@ -16,14 +16,14 @@ document.addEventListener('keydown', event => {
 
 // The platform hint is only used to choose a shortcut. All builds remain available.
 const agent = navigator.userAgent;
-const platform = /Windows NT/i.test(agent) ? 'win'
+const platform = /Android/i.test(agent) ? 'android' : /Windows NT/i.test(agent) ? 'win'
   : /Macintosh/i.test(agent) && navigator.maxTouchPoints < 2 ? 'apple' : '';
 if (platform) {
   const primary = document.querySelector('#primary');
   primary.href = document.querySelector('#get-' + platform).href;
   primary.querySelector('use').setAttribute('href', '#' + platform);
-  primary.querySelector('span').textContent = platform === 'win' ? '下载 Windows 版' : '下载 macOS 版';
-  document.querySelector('#requirements').textContent = platform === 'win'
+  primary.querySelector('span').textContent = platform === 'android' ? '下载 Android 版' : platform === 'win' ? '下载 Windows 版' : '下载 macOS 版';
+  document.querySelector('#requirements').textContent = platform === 'android' ? 'Android 9 及以上 · ARM64' : platform === 'win'
     ? 'Windows x64 · 安装包未签名' : 'macOS 14 及以上 · Apple 芯片 · 未经 Apple 公证';
   const secondary = document.querySelector('#secondary');
   secondary.href = '#download';
