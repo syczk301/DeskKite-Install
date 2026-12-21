@@ -1,4 +1,4 @@
-# DeskKite 3.0.25
+# DeskKite 3.0.26
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,27 +6,27 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.25/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.25/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.25/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.26/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.26/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.26/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.25) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.26) · [文件校验值](SHA256SUMS.txt)
 
-## 更新
+## 3.0.26 更新
 
-3.0.25 优化了 Windows 被控端的采集、编码和 UDP 中继发送，以及 Mac 控制端的解码和绘制。
-
-桌面端可手动选择 UDP 或 TCP，视频编码可选 H.265、H.264 或实验性的 AV1。建议两端都更新后再手动选择编码。自动模式保留动态码率和 TCP 兜底。
+- Mac 和 Windows 恢复本机重启入口。安装新版后，远控期间可以分别选择「立即重启」和「重启并自动重连」。
+- 传输协议和视频编码移到「设置 → 通用 → 连接偏好」。按设备选择 UDP、TCP、H.265、H.264 或实验性的 AV1，下次连接生效。使用自动模式可保留自动码率和 TCP 兜底。
+- 优化 Windows 的 AV1 硬件编解码和 Mac 的画面转换与解码，改进切换显示器以及调整码率时的画面恢复。Android 版本代码为 30026。
 
 ### 桌面端应用内更新
 
-从 3.0.5 起，在「设置 → 关于与更新」或远控窗口的控制中心检查更新。选择「安装并保持连接」，客户端会在后台校验并写入新版，当前会话继续使用原进程，下一次启动时生效。应用内更新不打开安装向导，Windows 仍可能要求确认管理员权限。
+在「设置 → 关于与更新」检查更新。选择「安装并保持连接」，客户端在后台校验并写入新版，当前会话继续运行。Windows 可能要求确认管理员权限。可稍后重启客户端让新版生效。
 
-单路同账号远控且双方支持时，被控端还可选择「安装并自动重连」。控制端同意后才会重启，切换时画面会短暂中断。
+单路同账号远控支持自动重连。被控端发起时，控制端同意后才会重启。切换期间画面会短暂中断。临时协助和多路会话不支持自动重连。
 
-控制端从 3.0.24 起，更新时可在单路同账号远控或观看中使用「重启并自动重连」。重启时画面会短暂中断，远端可能按原设置自动锁屏。
+**隐私屏开启时，重启期间实体屏幕可能暂时显示桌面。** 控制端会先看到提醒。重连后会重新申请隐私屏，请等到确认开启后再显示敏感内容。此操作保留原来的默认偏好。
 
-从 3.0.4 或更早版本首次升级时，旧客户端仍按原流程处理，可能显示安装界面。建议在空闲时完成这一次升级。
+首次从旧版升级时，按钮和提示仍由旧版控制。启动 3.0.26 后才会显示新版入口。要在隐私屏开启时协商更新重连，请将两端都升级到 3.0.26 或更高版本。
 
 ### Android
 
@@ -46,4 +46,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.25 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.26 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
