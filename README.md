@@ -1,4 +1,4 @@
-# DeskKite 3.0.29
+# DeskKite 3.0.30
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,18 +6,18 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.29/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.29/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.29/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.30/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.30/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.0.30/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.29) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.0.30) · [文件校验值](SHA256SUMS.txt)
 
-## 3.0.29 更新
+## 3.0.30 更新
 
-本次发布用于验证从 3.0.28 进行应用内升级的流程。三端同步更新版本号，功能与 3.0.28 相同。
-
-- Mac 和 Windows 可在「设置 → 关于与更新」中检查更新。安装成功后可选择立即重启，符合条件的会话可选择重启并自动重连。
-- Android ARM64 版本代码为 30029。
+- macOS 从 Dock 菜单选择远程桌面时，直接唤起指定会话，支持恢复隐藏或最小化的窗口。
+- 桌面端安全状态改用彩色实心盾牌。绿色表示已防护，蓝色表示部分开启，橙色表示需关注，红色表示未开启，灰色表示不可用。
+- 桌面端等待共享声音时也可以点击「关闭声音」。对方未确认时，等待 15 秒自动取消。改善发送队列拥堵时关闭声音的可靠性。
+- Android ARM64 同步更新音频处理，版本代码为 30030。
 
 ### 桌面端应用内更新
 
@@ -47,4 +47,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.29 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.0.30 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
