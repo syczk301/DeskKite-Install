@@ -1,4 +1,4 @@
-# DeskKite 3.1.2
+# DeskKite 3.1.3
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,19 +6,19 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.2/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.2/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.2/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.3/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.3/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.3/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.1.2) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.1.3) · [文件校验值](SHA256SUMS.txt)
 
-## 3.1.2 更新
+## 3.1.3 更新
 
-- Windows 控制 Mac 时，开启「下次自动开启」后，锁屏、短暂断联或切换空间导致隐私屏中断时会尝试恢复。请将两端都升级到 3.1.2。恢复期间实体屏幕可能可见，请等待新的遮挡确认。
-- 改善 Mac 短时卡顿时的遮挡稳定性，保留主动关闭、撤销权限和持续无响应时的退出保护。
-- 自动解锁开关和解锁设置移至远控窗口左上角盾牌的「安全偏好」。连接偏好保留在「设置 → 通用」。连接统计移除底部说明，保留全部指标。
-- 已通过模拟窗口及回环测试，真实锁屏和实体多屏场景尚未联测。
-- Android ARM64 同步更新版本号，版本代码为 30102。
+- 改善 Mac 长时间被控时的权限检测。DeskKite 主程序常驻检查权限，锁屏、解锁时按系统通知复查，不再每秒启动独立检测进程。锁屏画面采集帧率保持不变。
+- 区分锁屏、权限不足和检测暂时不可用，修正系统授权入口。若授权已失效，请在「系统设置 → 隐私与安全性」中为 DeskKite 开启辅助功能和屏幕录制，再点击「重新检查」。升级不会自动恢复已撤销的授权。
+- 系统明确拒绝锁屏画面采集时停止共享。已通过约 33 分钟本机回环和 30 分钟模拟权限监测，尚未完成跨设备长时间实测，无法确认系统撤权问题已彻底消除。
+- Windows x64 同步更新版本号。
+- Android ARM64 同步更新版本号，版本代码为 30103。
 
 ### 桌面端应用内更新
 
@@ -48,4 +48,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.1.2 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.1.3 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
