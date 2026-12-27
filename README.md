@@ -1,4 +1,4 @@
-# DeskKite 3.1.7
+# DeskKite 3.1.8
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,18 +6,18 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.7/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.7/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.7/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.8/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.8/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.8/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.1.7) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.1.8) · [文件校验值](SHA256SUMS.txt)
 
-## 3.1.7 更新
+## 3.1.8 更新
 
-- Windows 控制 Windows 时，点击后若连接正常但持续没有新画面，控制端会请求补发画面，避免重复发送点击。
-- Windows 被控端在锁屏或系统桌面采集连续失败时，会重建采集代理。锁屏采集频率保持不变。
-- 建议 Windows 两端一起更新。本次已通过模拟停帧和输入回归测试，真实双机任务栏操作仍待验证。
-- macOS 和 Android 同步更新到 3.1.7，Android ARM64 版本代码为 30107。
+- Windows 被控端改进任务栏点击和拖动处理，减少切换焦点时点击无响应、松开鼠标后仍保持按下的问题。过期点击不会重放。
+- 单击任务栏后若只收到一帧就停住，被控端会检查画面是否继续更新，必要时重新采集。为桌面输入服务和显卡读取增加超时处理，锁屏采集频率保持不变。
+- Windows 控制端改进远控窗口最小化后还原时的画面刷新。建议控制端和被控端一起更新。已通过 Windows 本机回环和任务栏定位测试，双机真实点击仍待验证。
+- macOS 和 Android 同步更新至 3.1.8，Android ARM64 版本代码为 30108。
 
 ### 桌面端应用内更新
 
@@ -47,4 +47,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.1.7 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.1.8 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
