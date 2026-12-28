@@ -1,4 +1,4 @@
-# DeskKite 3.1.9
+# DeskKite 3.2.2
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,29 +6,24 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.9/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.9/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.1.9/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.2/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.2/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.2/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.1.9) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.2) · [文件校验值](SHA256SUMS.txt)
 
-## [3.2.1 测试版](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.1)
+## 正式版与测试版双向切换
 
-本次提供 macOS、Windows 和 Android 测试版。正式版仍为 3.1.9。首次体验请从本页下载对应安装包。3.1.9 的常规更新不会推送测试版。
+- Mac 和 Windows 打开「设置 → 关于与更新」，选择「正式版」或「测试版」。核对目标版本，点「安装并切换」，再选择重启时间。
+- Android 打开「我的 → 关于与更新」。选择渠道，下载并确认切换，在系统窗口点「更新」。无需卸载应用。
+- 当前版本行显示正在运行的程序。选择渠道会自动检查，安装并重新打开后才会切换。只有切到另一渠道时才允许安装较低版本。同一渠道仍只接收更高版本。
+- Android 统一了设备、远程协助、个人设置和远控界面。控制电脑时点「输入」调出手机键盘，支持中文选字、编辑和发送。观看模式不会转发输入。
 
-- Mac 和 Windows 在「设置 → 关于与更新」中选择「正式版」或「测试版」。Android 在「我的」中选择更新渠道。安装 3.2.1 后默认订阅测试版，切换后记住本机选择。切回正式版只接收后续更高版本，当前安装不会降级。
-- 局域网直连、外网打洞和中继可并行准备。支持双节点观测、IPv6 直连及有限的端口预测，其中双节点和公网 IPv6 需要网关支持。
-- 同账号自动连接可在中继和直连之间切换。两端均支持时，换线保留会话、观看限制和输入权限。网络完全中断时仍可能短暂停顿。
-- 桌面端可在「设置 → 通用」开启多网卡直连探测。默认关闭，开启后可能使用与代理或 VPN 不同的网络出口。
+使用 3.1.9 正式版或 3.2.1 测试版时，请先在现有渠道检查更新，或下载本页对应平台的常规安装包。首次更新成功后，再使用新的渠道切换入口。
 
-[macOS · Apple 芯片](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/DeskKite-macOS-arm64.dmg) · [Windows · x64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/DeskKite-Windows-x64-setup.exe) · [Android · ARM64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/DeskKite-Android-arm64.apk) · [SHA-256 校验值](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/SHA256SUMS.txt)
+## 本次更新
 
-## 3.1.9 正式版更新
-
-- 改进 Mac 锁屏界面的密码输入节奏。首个字符后留出时间让输入框就绪，最后一个字符后稍等再提交，减少漏字导致的解锁失败。
-- 连接断开并重连后，旧会话的解锁请求会停止，不再向新会话输入或回传结果。保留逐键权限检查，不自动重试，锁屏画面采集频率不变。
-- 已通过模拟慢速输入框、1 至 128 个字符及断线重连测试。真实锁屏解锁效果仍待验证。使用此修复请更新被控 Mac。
-- Windows 与 Android 同步更新至 3.1.9，Android ARM64 版本代码为 30109。
+桌面连接会同时尝试局域网、外网直连和中继，改善网络变化时的线路选择。多网卡直连探测默认关闭，可在「设置 → 通用」启用。
 
 ### 桌面端应用内更新
 
@@ -58,4 +53,4 @@ Windows PowerShell
 
 ## 许可
 
-本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 3.1.9 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
+本仓库发布官网静态页面、安装文件、更新清单、校验值和说明，不包含 DeskKite 应用源码。[MIT](LICENSE) 适用于本仓库原创文档。DeskKite 的自有应用代码保留所有权利。第三方组件沿用各自许可，桌面端详见安装包内的 NOTICES.txt。
