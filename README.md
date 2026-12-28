@@ -12,7 +12,18 @@
 
 [版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.1.9) · [文件校验值](SHA256SUMS.txt)
 
-## 3.1.9 更新
+## [3.2.1 测试版](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.1)
+
+本次提供 macOS、Windows 和 Android 测试版。正式版仍为 3.1.9。首次体验请从本页下载对应安装包。3.1.9 的常规更新不会推送测试版。
+
+- Mac 和 Windows 在「设置 → 关于与更新」中选择「正式版」或「测试版」。Android 在「我的」中选择更新渠道。安装 3.2.1 后默认订阅测试版，切换后记住本机选择。切回正式版只接收后续更高版本，当前安装不会降级。
+- 局域网直连、外网打洞和中继可并行准备。支持双节点观测、IPv6 直连及有限的端口预测，其中双节点和公网 IPv6 需要网关支持。
+- 同账号自动连接可在中继和直连之间切换。两端均支持时，换线保留会话、观看限制和输入权限。网络完全中断时仍可能短暂停顿。
+- 桌面端可在「设置 → 通用」开启多网卡直连探测。默认关闭，开启后可能使用与代理或 VPN 不同的网络出口。
+
+[macOS · Apple 芯片](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/DeskKite-macOS-arm64.dmg) · [Windows · x64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/DeskKite-Windows-x64-setup.exe) · [Android · ARM64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/DeskKite-Android-arm64.apk) · [SHA-256 校验值](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.1/SHA256SUMS.txt)
+
+## 3.1.9 正式版更新
 
 - 改进 Mac 锁屏界面的密码输入节奏。首个字符后留出时间让输入框就绪，最后一个字符后稍等再提交，减少漏字导致的解锁失败。
 - 连接断开并重连后，旧会话的解锁请求会停止，不再向新会话输入或回传结果。保留逐键权限检查，不自动重试，锁屏画面采集频率不变。
