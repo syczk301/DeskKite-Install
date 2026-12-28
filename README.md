@@ -12,6 +12,12 @@
 
 [版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.2) · [文件校验值](SHA256SUMS.txt)
 
+**[测试版 3.2.3](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.3)**
+
+[macOS · Apple 芯片](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.3/DeskKite-macOS-arm64.dmg) · [Windows · x64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.3/DeskKite-Windows-x64-setup.exe) · [Android · ARM64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.3/DeskKite-Android-arm64.apk) · [SHA-256 校验值](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.3/SHA256SUMS.txt)
+
+正式版 3.2.2 与测试版 3.2.3 共享本次功能。测试版用于跟进后续预发布。Android 从测试版返回时会自动选用配套包，保留本机数据。首次安装请下载下方的常规 APK。
+
 ## 正式版与测试版双向切换
 
 - Mac 和 Windows 打开「设置 → 关于与更新」，选择「正式版」或「测试版」。核对目标版本，点「安装并切换」，再选择重启时间。
