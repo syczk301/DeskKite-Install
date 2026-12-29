@@ -1,4 +1,4 @@
-# DeskKite 3.2.2
+# DeskKite 3.2.4
 
 [官方网站](https://syczk301.github.io/DeskKite-Install/) · [下载客户端](https://syczk301.github.io/DeskKite-Install/#download)
 
@@ -6,27 +6,17 @@
 
 | 系统 | 安装包 | 安装步骤 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.2/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
-| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.2/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
-| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.2/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| macOS 14 及以上 · Apple 芯片 | [下载 DMG](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-macOS-arm64.dmg) | 退出 DeskKite，打开磁盘映像，将 DeskKite 拖入「应用程序」。首次使用按需授予录屏与辅助功能权限。 |
+| Windows · x64 | [下载安装程序](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-Windows-x64-setup.exe) | 运行安装向导并确认管理员授权。若已有连接，选择「保持连接升级」，结束会话后再从托盘退出客户端。安装程序会配置远控服务及本地子网直连规则。 |
+| Android 9 及以上 · ARM64 | [下载 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-Android-arm64.apk) | 在手机上打开 APK，按系统提示确认安装。 |
 
-[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.2) · [文件校验值](SHA256SUMS.txt)
+[版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.4) · [文件校验值](SHA256SUMS.txt)
 
-**[测试版 3.2.4](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.4)**
+3.2.4 已从测试版转为正式版，安装包和校验值保持不变。已安装 3.2.4 的用户在「关于与更新」点「正式版」即可，无需重新安装。Mac 和 Windows 从「设置」进入，Android 从「我的」进入。
 
-[macOS · Apple 芯片](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-macOS-arm64.dmg) · [Windows · x64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-Windows-x64-setup.exe) · [Android · ARM64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-Android-arm64.apk) · [SHA-256 校验值](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/SHA256SUMS.txt)
-
-修复 Windows 被控端对任务栏隐藏图标面板的识别。使用此修复请更新被控电脑。正式版 3.2.2 保持不变。
-
-在「关于与更新」点「正式版」或「测试版」即可切换更新渠道。选择立即保存在本机，离线也能切换。同一版本转为正式版后无需重新下载安装。切换渠道不会自动降级，也不会中断正在进行的远控。
-
-Mac 和 Windows 从「设置」进入，Android 从「我的」进入。要更换已安装的版本，请在切换渠道后点「检查更新」。核对目标版本，按需安装或回退。Android 回退至 3.2.2 时由应用选择配套包，需在系统窗口确认更新。
-
-在 3.2.2 正式版或 3.2.3 测试版中，选择渠道会自动检查。按旧版界面提示完成首次升级后，即可使用新的渠道切换方式。
-
-- Android 统一了设备、远程协助、个人设置和远控界面。控制电脑时点「输入」调出手机键盘，支持中文选字、编辑和发送。观看模式不会转发输入。
-
-使用 3.1.9 正式版或 3.2.1 测试版时，请先在现有渠道检查更新，或下载本页对应平台的常规安装包。首次更新成功后，再使用新的渠道切换入口。
+- 修复 Windows 被控端对任务栏隐藏图标面板的识别。请更新被控电脑。
+- 三端支持离线切换更新渠道，重启后保留选择。切换不会自动降级或中断远控。
+- Android 3.2.2 的应用内更新会拒绝原测试包的渠道标记。请直接下载 [3.2.4 常规 APK](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.4/DeskKite-Android-arm64.apk) 覆盖安装，无需卸载。安装后请确认已选「正式版」。附件中带有 stable-3.2.2 的 APK 是旧版回退包，请勿用于升级。
 
 ## 本次更新
 
