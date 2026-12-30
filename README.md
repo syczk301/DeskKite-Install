@@ -12,6 +12,18 @@
 
 [版本说明](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.4) · [文件校验值](SHA256SUMS.txt)
 
+## [3.2.5 测试版](https://github.com/syczk301/DeskKite-Install/releases/tag/v3.2.5)
+
+本次测试针对 Mac 自动锁屏后，四位密码只显示三个圆点就提交的问题。被控 Mac 会先用一次单独的 Shift 操作唤醒输入框，稍等后再逐位输入。已通过模拟回归，仍需在真实自动锁屏环境验证。请更新被控 Mac。
+
+正式版保持 3.2.4。在「关于与更新」选择「测试版」，再点「检查更新」安装。只切换渠道不会自动安装或降级。
+
+Android 请使用常规 APK。带 stable-3.2.4 的附件仅供应用内回退使用。
+
+[macOS · Apple 芯片](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.5/DeskKite-macOS-arm64.dmg) · [Windows · x64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.5/DeskKite-Windows-x64-setup.exe) · [Android · ARM64](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.5/DeskKite-Android-arm64.apk) · [SHA-256 校验值](https://github.com/syczk301/DeskKite-Install/releases/download/v3.2.5/SHA256SUMS.txt)
+
+## 3.2.4 正式版
+
 3.2.4 已从测试版转为正式版，安装包和校验值保持不变。已安装 3.2.4 的用户在「关于与更新」点「正式版」即可，无需重新安装。Mac 和 Windows 从「设置」进入，Android 从「我的」进入。
 
 - 修复 Windows 被控端对任务栏隐藏图标面板的识别。请更新被控电脑。
